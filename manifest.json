@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "PokeRogue Gacha Rig (personal)",
+  "version": "0.1.0",
+  "description": "Personal: picks egg gacha results before they are pulled. Not for distribution.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "host_permissions": [
+    "https://pokerogue.net/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://pokerogue.net/*"
+      ],
+      "js": [
+        "phaser-shim.js",
+        "rig.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Gacha rig",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
